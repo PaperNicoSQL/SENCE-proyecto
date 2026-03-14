@@ -1,0 +1,31 @@
+body{
+    background-color: #FAF3E1;
+    margin: 0;
+    padding: 0;
+    color : #333;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+header{
+    background-color: #355872;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+header nav a{
+    color: #B7BDF7;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+main section h2 {
+    color: #980404;
+    margin-top: 20px;
+    font-weight: bold;
+}
+.contenedor-imagen img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; 
+}
